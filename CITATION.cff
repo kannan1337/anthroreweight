@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the method paper below."
+title: "anthroreweight: nearest-neighbour reweighting of anthropometric data"
+type: software
+abstract: "anthroreweight gives each person in a detailed anthropometric sample a weight, so that the weighted sample follows a survey of the target population in the measurements the two share. It implements the nearest-neighbour method of Kumar and Parkinson (2018)."
+authors:
+  - family-names: "Kumar"
+    given-names: "Kannan Anil"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0000-0002-9000-7876"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/kannan1337/anthroreweight"
+keywords:
+  - anthropometry
+  - reweighting
+  - survey weighting
+  - design for human variability
+  - human factors
+  - ergonomics
+  - NHANES
+  - ANSUR II
+preferred-citation:
+  type: article
+  title: "Reweighting anthropometric data using a nearest neighbour approach"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Kannan Anil"
+    - family-names: "Parkinson"
+      given-names: "Matthew B."
+  journal: "Ergonomics"
+  volume: 61
+  issue: 7
+  start: 923
+  end: 932
+  year: 2018
+  doi: "10.1080/00140139.2017.1421265"

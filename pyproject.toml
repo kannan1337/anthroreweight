@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "anthroreweight"
+version = "0.1.0"
+description = "Nearest-neighbour reweighting of anthropometric data to a target population"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kannan Anil Kumar" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = [
+    "anthropometry",
+    "anthropometric data",
+    "reweighting",
+    "nearest neighbour",
+    "survey weighting",
+    "design for human variability",
+    "human factors",
+    "ergonomics",
+    "digital human modelling",
+    "NHANES",
+    "ANSUR II",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/kannan1337/anthroreweight"
+Repository = "https://github.com/kannan1337/anthroreweight"
+Documentation = "https://github.com/kannan1337/anthroreweight/blob/main/docs/guide.md"
+Issues = "https://github.com/kannan1337/anthroreweight/issues"
+Changelog = "https://github.com/kannan1337/anthroreweight/releases"
+"Method paper" = "https://doi.org/10.1080/00140139.2017.1421265"
+
+[project.optional-dependencies]
+data = ["pandas>=2.0"]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "pandas>=2.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/anthroreweight"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules --import-mode=importlib"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
