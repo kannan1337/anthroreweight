@@ -9,6 +9,8 @@ authors:
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0000-0002-9000-7876"
 version: 0.1.0
+date-released: "2026-12-27"
+doi: 10.5281/zenodo.25692720
 license: MIT
 repository-code: "https://github.com/kannan1337/anthroreweight"
 keywords:

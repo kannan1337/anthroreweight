@@ -99,8 +99,9 @@ Please use the [GitHub issues](https://github.com/kannan1337/anthroreweight/issu
 
 ## How to cite
 
-Please cite the method paper. Each release is also archived on Zenodo with its
-own DOI, for citing a specific version.
+Please cite the method paper. The software is archived on Zenodo at
+https://doi.org/10.5281/zenodo.25692720, which covers all versions. To cite the
+version you used, take its own DOI from that page.
 
 Kannan Anil Kumar and Matthew B. Parkinson (2018). Reweighting anthropometric
 data using a nearest neighbour approach. *Ergonomics* 61(7), 923–932.
